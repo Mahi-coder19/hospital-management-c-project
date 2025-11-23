@@ -1,0 +1,118 @@
+========================================
+HOSPITAL MANAGEMENT SYSTEM
+COMPILATION INSTRUCTIONS FOR WINDOWS
+========================================
+
+OPTION 1: Online Compiler (Easiest - No Installation Required)
+----------------------------------------------------------------
+1. Open your web browser
+2. Go to: https://www.onlinegdb.com/online_c_compiler
+3. Open the file "main.c" in a text editor
+4. Copy ALL the code from main.c
+5. Paste it into the online compiler
+6. Click the "Run" button
+7. Use the program in the online console
+
+OPTION 2: Install MinGW-w64 (Recommended)
+----------------------------------------------------------------
+1. Download MinGW-w64:
+   - Go to: https://www.mingw-w64.org/downloads/
+   - Or direct link: https://github.com/niXman/mingw-builds-binaries/releases
+   - Download the latest x86_64-win32-seh version
+
+2. Install MinGW:
+   - Extract the downloaded file to C:\mingw64
+   - Add to PATH: C:\mingw64\bin
+
+3. Verify installation:
+   - Open Command Prompt
+   - Type: gcc --version
+   - You should see version information
+
+4. Compile the program:
+   - Open Command Prompt
+   - Navigate to: cd C:\Users\asus\Desktop\hospital_management
+   - Run: gcc main.c -o hospital_management.exe
+   - Run the program: hospital_management.exe
+
+OPTION 3: Using Visual Studio (If Already Installed)
+----------------------------------------------------------------
+1. Open "Developer Command Prompt for VS"
+2. Navigate to: cd C:\Users\asus\Desktop\hospital_management
+3. Compile: cl main.c /Fe:hospital_management.exe
+4. Run: hospital_management.exe
+
+OPTION 4: Using Code::Blocks IDE
+----------------------------------------------------------------
+1. Download Code::Blocks with MinGW:
+   - Go to: http://www.codeblocks.org/downloads
+   - Download "codeblocks-20.03mingw-setup.exe"
+
+2. Install Code::Blocks
+
+3. Create new project:
+   - File > New > Project > Console Application
+   - Choose C language
+   - Replace the default code with contents of main.c
+
+4. Build and Run:
+   - Press F9 or click Build & Run
+
+OPTION 5: Using Dev-C++
+----------------------------------------------------------------
+1. Download Dev-C++:
+   - Go to: https://sourceforge.net/projects/orwelldevcpp/
+
+2. Install Dev-C++
+
+3. Open Dev-C++:
+   - File > Open > Select main.c
+   - Press F11 to compile and run
+
+========================================
+QUICK START AFTER COMPILATION
+========================================
+
+1. Run the program: hospital_management.exe
+
+2. First, add some doctors (Option 6):
+   - Example: Dr. Smith, Cardiology
+   - Example: Dr. Jones, Pediatrics
+
+3. Then add patients (Option 1):
+   - Enter patient details
+
+4. Schedule appointments (Option 9):
+   - Link patients with doctors
+
+5. Always exit with Option 0 to save data!
+
+========================================
+TROUBLESHOOTING
+========================================
+
+Problem: "gcc is not recognized"
+Solution: GCC is not installed or not in PATH. Use Option 1 (Online) or install MinGW (Option 2)
+
+Problem: Program closes immediately
+Solution: Run from Command Prompt, not by double-clicking
+
+Problem: Data not saving
+Solution: Always exit using Option 0, not by closing window
+
+Problem: Cannot find .dat files
+Solution: They are created automatically in the same folder as the .exe file
+
+========================================
+NEED HELP?
+========================================
+
+For beginners, we recommend:
+1. Use Online Compiler (Option 1) - No installation needed
+2. Or install Code::Blocks (Option 4) - Easy to use IDE
+
+For advanced users:
+1. Install MinGW (Option 2) - Professional setup
+2. Use command line compilation
+
+========================================
